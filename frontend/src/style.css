@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap');
+:root{font-family:'DM Sans',sans-serif;color:#18251f;background:#f6f7f2;font-synthesis:none}
+*{box-sizing:border-box}body{margin:0}.page{max-width:1180px;margin:auto;padding:0 34px}
+.navbar{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #e2e7df}
+.logo{font:800 25px Manrope,sans-serif;color:#17251e;text-decoration:none;letter-spacing:-1px}.logo span{color:#36845e}
+.nav-note,.eyebrow{font-size:10px;letter-spacing:1.7px;font-weight:700;color:#668171}
+.hero{padding:78px 0 70px;max-width:690px}.hero h1{font:800 clamp(44px,7vw,76px)/1.04 Manrope,sans-serif;letter-spacing:-4px;margin:18px 0}
+.hero h1 span{color:#36845e}.intro{font-size:17px;line-height:1.7;color:#66736b;max-width:540px;margin-bottom:28px}
+.cta,button{background:#286c4b;color:white;text-decoration:none;border:0;border-radius:8px;padding:14px 20px;font-weight:700;cursor:pointer}
+.cta span,button span{margin-left:18px}.layout{display:grid;grid-template-columns:1.5fr 1fr;gap:36px;align-items:start}
+.section-title{display:flex;justify-content:space-between;align-items:end;margin-bottom:18px}.section-title h2,.form-card h2{font:700 26px Manrope;margin:7px 0 0}
+select,input,textarea{font:inherit;border:1px solid #dce3dc;border-radius:7px;padding:11px;background:white;color:#26372e;width:100%}
+.section-title select{width:auto}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.item-card,.form-card,.empty{background:white;border:1px solid #e5e9e3;border-radius:12px;padding:20px}
+.item-card h3{font:700 18px Manrope;margin:13px 0 7px}.item-card p{font-size:13px;line-height:1.5;color:#68756d;min-height:38px}
+.pill{font-size:10px;font-weight:700;letter-spacing:1px;display:inline-block;padding:6px 9px;border-radius:20px;background:#fff0df;color:#9b5a19}
+.pill.found{background:#e3f4e9;color:#286c4b}.meta{font-size:12px;color:#52685a;margin:14px 0 8px}.item-card small{font-size:11px;color:#89948d}
+.form-card{display:grid;gap:13px;padding:25px}.form-card h2{margin-bottom:6px}.form-card label{display:grid;gap:7px;font-size:12px;font-weight:700;color:#405348}
+.form-card button{margin-top:5px}.form-card button:disabled{opacity:.65;cursor:wait}
+.message{padding:12px;background:#e6f2e9;border-radius:7px;color:#286c4b;font-size:13px;margin-bottom:14px}
+.empty{grid-column:1/-1;color:#718077;text-align:center;padding:35px 15px}
+footer{text-align:center;padding:55px 0 28px;color:#849087;font-size:12px}
+@media(max-width:800px){.layout{grid-template-columns:1fr}.hero{padding:55px 0}.page{padding:0 18px}.cards{grid-template-columns:1fr}.nav-note{font-size:8px}}
+/* KIET College Background */
+
+body {
+    background-image:
+            linear-gradient(
+                    rgba(255, 255, 255, 0.72),
+                    rgba(255, 255, 255, 0.72)
+            ),
+            url('/college-bg.jpg');
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-color: #f8faf8;
+    min-height: 100vh;
+}
